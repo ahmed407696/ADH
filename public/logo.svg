@@ -1,0 +1,17 @@
+<svg width="480" height="120" viewBox="0 0 480 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ADI HASH logo">
+  <defs>
+    <linearGradient id="adiHashBolt" x1="36" y1="26" x2="92" y2="98" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2E7BFF"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+  <!-- Mark: hexagon power badge + lightning bolt -->
+  <g transform="translate(8, 8) scale(1.1)">
+    <polygon points="116,64 90,102.8 38,102.8 12,64 38,25.2 90,25.2"
+             fill="none" stroke="#0B0F14" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M64 26 L36 60 L54 60 L62 98 L74 60 L92 60 Z" fill="url(#adiHashBolt)"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="112" y="76" font-family="'Sora','Segoe UI',system-ui,sans-serif" font-size="52" font-weight="800" letter-spacing="1.5" fill="#0B0F14">ADI</text>
+  <text x="262" y="76" font-family="'Sora','Segoe UI',system-ui,sans-serif" font-size="52" font-weight="500" letter-spacing="1.5" fill="#2E7BFF">HASH</text>
+</svg>

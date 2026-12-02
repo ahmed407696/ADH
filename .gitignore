@@ -1,0 +1,26 @@
+# dependencies
+node_modules/
+
+# next.js
+.next/
+out/
+build/
+
+# production
+*.tsbuildinfo
+
+# env & secrets — NEVER commit
+.env
+.env.local
+.env.*.local
+
+# supabase
+supabase/.temp/
+supabase/.branches/
+.vercel/
+
+# misc
+*.log
+.DS_Store
+coverage/
+.vscode/

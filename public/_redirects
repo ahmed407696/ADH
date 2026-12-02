@@ -1,0 +1,11 @@
+# ADI HASH — Cloudflare Pages redirects
+
+# Enforce trailing slashes (site uses trailingSlash: true)
+/* /:splat 200
+
+# Admin area is protected (client-side guard + server-side auth)
+/admin /admin/ 301
+/admin/login /admin/login/ 301
+
+# Quote confirmation is session-scoped, never indexed
+/quote/confirmation /quote/confirmation/ 301

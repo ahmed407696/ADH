@@ -1,0 +1,94 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#141A22"/>
+      <stop offset="1" stop-color="#0B0F14"/>
+    </linearGradient>
+    <linearGradient id="bolt" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#2E7BFF"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <g stroke="rgba(255,255,255,0.05)" stroke-width="1">
+    <line x1="0*20" y1="0" x2="0*20" y2="600"/>
+<line x1="1*20" y1="0" x2="1*20" y2="600"/>
+<line x1="2*20" y1="0" x2="2*20" y2="600"/>
+<line x1="3*20" y1="0" x2="3*20" y2="600"/>
+<line x1="4*20" y1="0" x2="4*20" y2="600"/>
+<line x1="5*20" y1="0" x2="5*20" y2="600"/>
+<line x1="6*20" y1="0" x2="6*20" y2="600"/>
+<line x1="7*20" y1="0" x2="7*20" y2="600"/>
+<line x1="8*20" y1="0" x2="8*20" y2="600"/>
+<line x1="9*20" y1="0" x2="9*20" y2="600"/>
+<line x1="10*20" y1="0" x2="10*20" y2="600"/>
+<line x1="11*20" y1="0" x2="11*20" y2="600"/>
+<line x1="12*20" y1="0" x2="12*20" y2="600"/>
+<line x1="13*20" y1="0" x2="13*20" y2="600"/>
+<line x1="14*20" y1="0" x2="14*20" y2="600"/>
+<line x1="15*20" y1="0" x2="15*20" y2="600"/>
+<line x1="16*20" y1="0" x2="16*20" y2="600"/>
+<line x1="17*20" y1="0" x2="17*20" y2="600"/>
+<line x1="18*20" y1="0" x2="18*20" y2="600"/>
+<line x1="19*20" y1="0" x2="19*20" y2="600"/>
+<line x1="20*20" y1="0" x2="20*20" y2="600"/>
+<line x1="21*20" y1="0" x2="21*20" y2="600"/>
+<line x1="22*20" y1="0" x2="22*20" y2="600"/>
+<line x1="23*20" y1="0" x2="23*20" y2="600"/>
+<line x1="24*20" y1="0" x2="24*20" y2="600"/>
+<line x1="25*20" y1="0" x2="25*20" y2="600"/>
+<line x1="26*20" y1="0" x2="26*20" y2="600"/>
+<line x1="27*20" y1="0" x2="27*20" y2="600"/>
+<line x1="28*20" y1="0" x2="28*20" y2="600"/>
+<line x1="29*20" y1="0" x2="29*20" y2="600"/>
+<line x1="30*20" y1="0" x2="30*20" y2="600"/>
+<line x1="31*20" y1="0" x2="31*20" y2="600"/>
+<line x1="32*20" y1="0" x2="32*20" y2="600"/>
+<line x1="33*20" y1="0" x2="33*20" y2="600"/>
+<line x1="34*20" y1="0" x2="34*20" y2="600"/>
+<line x1="35*20" y1="0" x2="35*20" y2="600"/>
+<line x1="36*20" y1="0" x2="36*20" y2="600"/>
+<line x1="37*20" y1="0" x2="37*20" y2="600"/>
+<line x1="38*20" y1="0" x2="38*20" y2="600"/>
+<line x1="39*20" y1="0" x2="39*20" y2="600"/>
+<line x1="40*20" y1="0" x2="40*20" y2="600"/>
+    <line x1="0" y1="0*20" x2="800" y2="0*20"/>
+<line x1="0" y1="1*20" x2="800" y2="1*20"/>
+<line x1="0" y1="2*20" x2="800" y2="2*20"/>
+<line x1="0" y1="3*20" x2="800" y2="3*20"/>
+<line x1="0" y1="4*20" x2="800" y2="4*20"/>
+<line x1="0" y1="5*20" x2="800" y2="5*20"/>
+<line x1="0" y1="6*20" x2="800" y2="6*20"/>
+<line x1="0" y1="7*20" x2="800" y2="7*20"/>
+<line x1="0" y1="8*20" x2="800" y2="8*20"/>
+<line x1="0" y1="9*20" x2="800" y2="9*20"/>
+<line x1="0" y1="10*20" x2="800" y2="10*20"/>
+<line x1="0" y1="11*20" x2="800" y2="11*20"/>
+<line x1="0" y1="12*20" x2="800" y2="12*20"/>
+<line x1="0" y1="13*20" x2="800" y2="13*20"/>
+<line x1="0" y1="14*20" x2="800" y2="14*20"/>
+<line x1="0" y1="15*20" x2="800" y2="15*20"/>
+<line x1="0" y1="16*20" x2="800" y2="16*20"/>
+<line x1="0" y1="17*20" x2="800" y2="17*20"/>
+<line x1="0" y1="18*20" x2="800" y2="18*20"/>
+<line x1="0" y1="19*20" x2="800" y2="19*20"/>
+<line x1="0" y1="20*20" x2="800" y2="20*20"/>
+<line x1="0" y1="21*20" x2="800" y2="21*20"/>
+<line x1="0" y1="22*20" x2="800" y2="22*20"/>
+<line x1="0" y1="23*20" x2="800" y2="23*20"/>
+<line x1="0" y1="24*20" x2="800" y2="24*20"/>
+<line x1="0" y1="25*20" x2="800" y2="25*20"/>
+<line x1="0" y1="26*20" x2="800" y2="26*20"/>
+<line x1="0" y1="27*20" x2="800" y2="27*20"/>
+<line x1="0" y1="28*20" x2="800" y2="28*20"/>
+<line x1="0" y1="29*20" x2="800" y2="29*20"/>
+<line x1="0" y1="30*20" x2="800" y2="30*20"/>
+  </g>
+  <circle cx="400" cy="270" r="150" fill="rgba(46,123,255,0.08)"/>
+  <circle cx="400" cy="270" r="110" fill="rgba(34,211,238,0.06)"/>
+  <polygon points="400,150 480,210 480,330 400,390 320,330 320,210" fill="none" stroke="#2E7BFF" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M400 200 L350 250 L385 250 L375 320 L425 250 L395 250 L405 320 Z" fill="url(#bolt)"/>
+  <text x="400" y="430" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="42" font-weight="800" fill="#FFFFFF" letter-spacing="2">ADI HASH</text>
+  <text x="400" y="475" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="500" fill="#2E7BFF" letter-spacing="3">TELECOMMUNICATIONS</text>
+  <text x="400" y="530" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="rgba(244,246,249,0.45)" letter-spacing="2">PLACEHOLDER — ADD REAL PHOTOGRAPHY</text>
+</svg>
